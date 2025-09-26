@@ -2,7 +2,7 @@
 
 ## Project Technical Description
 
-**Project Name:** Infinity Force (inferred from folder name)
+**Project Name:** Infinity Force
 
 ### Overview
 
